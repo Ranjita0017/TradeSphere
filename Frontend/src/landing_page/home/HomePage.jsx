@@ -14,9 +14,9 @@ function HomePage() {
        <Navbar/>
        <Hero/>
         <Awards/>
-        <Education/>
-        <Pricing/>
         <Stats/>
+        <Pricing/>
+        <Education/>
         <OpenAccount/>
         <Footer/>
        </>
