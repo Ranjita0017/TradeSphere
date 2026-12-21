@@ -1,0 +1,18 @@
+# Old Git repository backup
+Frontend/.git_backup/
+Frontend/.git/
+Frontend-backup.bundle
+
+# Dependencies
+node_modules/
+
+# Old Git repository backup
+Frontend/.git_backup/
+Frontend/.git/
+Frontend-backup.bundle
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
