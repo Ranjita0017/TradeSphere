@@ -19,7 +19,7 @@ function Stats() {
                 </div>
                 <div className="col-6 p-5">
                     <img src="Media/Images/ecosystem.png" style={{width:"90%"}}/>
-                    <div className="text-center">
+                    <div className="text-center mb-5">
                         <a href="" className="mx-5" style={{textDecoration:"none"}}>Explore <i class="fa-solid fa-right-long"></i></a>
                         <a href="" style={{textDecoration:"none"}}>Try kite demo <i class="fa-solid fa-right-long"></i></a>
                     </div>
