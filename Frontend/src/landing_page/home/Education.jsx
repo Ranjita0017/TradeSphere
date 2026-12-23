@@ -5,7 +5,7 @@ function Education() {
                 <div className="col-6">
                     <img src="Media/Images/education.svg" alt="education image" style={{width:"70%"}}/>
                 </div>
-                <div className="col-6">
+                <div className="col-6 mb-5">
                     <h1 className="mb-4 fs-2">Free and open market education</h1>
                     <p>Varsity, the largest online stock market education book in the world covering everything from basic to advanced.</p>
                     <a href="" style={{textDecoration:"none"}}> Varisity <i class="fa-solid fa-right-long"></i></a>
