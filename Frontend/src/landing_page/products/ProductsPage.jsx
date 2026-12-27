@@ -14,7 +14,12 @@ function ProductsPage() {
             learnMore=""
             googlePlay="" 
             appStore=""/>
-            <RightSection/>
+            <RightSection
+            productName="Console" 
+            productDescription="The central dashboard for your Zerodha account. Gain insights into your trades and investments with in-depth reports and visualisations." 
+            learnMore=""
+            imageUrl = "Media/Images/console.png"
+            />
             <LeftSection 
             imageUrl="/Media/Images/coin.png"
             productName="Coin" 
@@ -23,7 +28,12 @@ function ProductsPage() {
             learnMore=""
             googlePlay="" 
             appStore=""/>
-            <RightSection/>
+            <RightSection
+            productName="Kite Connect API" 
+            productDescription="Build powerful trading platforms and experiences with our super simple HTTP/JSON APIs. If you are a startup, build your investment app and showcase it to our clientbase." 
+            learnMore=""
+            imageUrl = "Media/Images/kiteconnect.png"
+            />
             <LeftSection 
             imageUrl="/Media/Images/varsity.png"
             productName="Varsity" 
@@ -32,7 +42,6 @@ function ProductsPage() {
             learnMore=""
             googlePlay="" 
             appStore=""/>
-            <RightSection/>
             <Universe/>
         </>
      );
