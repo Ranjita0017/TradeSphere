@@ -91,3 +91,27 @@ button:focus-visible {
 .footer-icons{
   color: grey;
 }
+
+#supportHero{
+  background-color: rgb(56,126,209);
+  color: white;
+}
+
+#supportHero a{
+  color: white;
+  margin-left: 16px;
+}
+
+#supportHero input{
+  padding: 20px 25px;
+  width: 95%;
+  font-size: 14px;
+  border: none;
+  border-radius: 10px;
+}
+
+#supportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
