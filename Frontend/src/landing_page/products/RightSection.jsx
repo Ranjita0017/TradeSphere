@@ -1,6 +1,6 @@
 function RightSection({productName, productDescription, learnMore, imageUrl}) {
     return ( 
-       <div className="container mt-5">
+       <div className="container mt-5 mb-5">
             <div className="row p-5">
                 <div className="col-5">
                     <h1>{productName}</h1>

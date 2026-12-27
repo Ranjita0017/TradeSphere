@@ -1,7 +1,7 @@
 function LeftSection({
     imageUrl, productName, productDescription, tryDemo, learnMore, googlePlay, appStore}){
     return (
-        <div className="container mt-5">
+        <div className="container mt-5 mb-5">
             <div className="row mt-5">
                 <div className="col-5 p-5">
                     <img src={imageUrl}/>
