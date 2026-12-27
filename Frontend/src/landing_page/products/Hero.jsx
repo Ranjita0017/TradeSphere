@@ -1,6 +1,6 @@
 function Hero() {
   return (
-    <div className="container">
+    <div className="container mb-5 border-bottom">
       <div className="row text-center mt-5">
         <h1>Technology</h1>
         <h5 className="text-muted mt-4 fs-5"> Sleek, modern and intuitive trading platforms</h5>
