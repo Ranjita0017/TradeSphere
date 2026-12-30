@@ -1,0 +1,10 @@
+function Home() {
+    return ( 
+        <>
+            <TopBar/>
+            <Dashboard/>
+        </>
+     );
+}
+
+export default Home;
