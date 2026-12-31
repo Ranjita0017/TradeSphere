@@ -1,3 +1,6 @@
+ import TopBar from './TopBar.jsx';
+ import Dashboard from './Dashboard.jsx'
+
 function Home() {
     return ( 
         <>
