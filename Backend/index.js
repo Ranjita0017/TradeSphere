@@ -8,6 +8,7 @@ const bodyParser = require("body-parser");
 
 const {HoldingModel} = require("./models/HoldingModel");
 const {PositionModel} = require("./models/PositionModel");
+const {orderModel, OrderModel} = require("./models/OrderModel");
 
 const PORT = process.env.PORT || 3002;
 const url = process.env.MONGO_URL;
@@ -190,6 +191,17 @@ app.get("/allHoldings", async(req,res)=>{
 app.get("/allPositions", async(req,res)=>{
     let allPositions = await PositionModel.find({});
     res.json(allPositions);
+})
+
+app.post("/newOrder", async(req,res)=>{
+    let newOrder = new OrderModel({
+        name:req.body.name,
+        qty: req.body.qty,
+        price:req.body.price,
+        mode: req.body.mode
+    })
+    newOrder.save();
+    res.send("order saved");
 })
 
 app.listen(PORT, ()=>{
