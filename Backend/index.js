@@ -3,6 +3,8 @@ require("dotenv").config();
 const express = require("express");
 const app = express();
 const mongoose = require("mongoose");
+const cors = require("cors");
+const bodyParser = require("body-parser");
 
 const {HoldingModel} = require("./models/HoldingModel");
 const {PositionModel} = require("./models/PositionModel");
@@ -176,6 +178,19 @@ const url = process.env.MONGO_URL;
 //     })
 //     res.send("done!");
 // })
+
+app.use(cors());
+app.use(bodyParser.json());
+
+app.get("/allHoldings", async(req,res)=>{
+    let allHoldings = await HoldingModel.find({});
+    res.json(allHoldings);
+})
+
+app.get("/allPositions", async(req,res)=>{
+    let allPositions = await PositionModel.find({});
+    res.json(allPositions);
+})
 
 app.listen(PORT, ()=>{
     console.log("app started!");
